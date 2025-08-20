@@ -1,0 +1,39 @@
+@import "tailwindcss";
+
+@theme {
+  --text-sm: 0.75rem;
+  --text-base: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.75rem;
+  --text-3xl: 2.25rem;
+  --bg-btn-gradient: linear-gradient(97.65deg, #60bbee 0.33%, #0a72ad 93.35%);
+  --bg-black-gradient: linear-gradient(
+    219.84deg,
+    #474747 4.14%,
+    #222222 44.22%
+  );
+  --bg-blue-gradient: linear-gradient(
+    97.73deg,
+    #399fd8 -6.96%,
+    #0775b4 23.5%,
+    #003756 92.79%
+  );
+  --color-black-light: #242527;
+  --color-black-dark: #2b2b2b;
+  --color-gray-light: #e5e5e5;
+  --color-gray-dark: #c4c4c4;
+}
+
+.btn-gradient {
+  background: var(--bg-btn-gradient);
+}
+
+.black-gradient {
+  background: var(--bg-black-gradient);
+}
+
+.blue-gradient {
+  background: var(--bg-blue-gradient);
+}
